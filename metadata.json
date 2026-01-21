@@ -1,0 +1,7 @@
+{
+  "name": "HealthAdminPro",
+  "description": "A professional healthcare management platform designed for administrators, featuring service listings, industry insights, and AI-powered healthcare administration consulting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
